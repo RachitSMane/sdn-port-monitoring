@@ -101,11 +101,6 @@ Logs are stored at:
 * Alert generation
 * File-based logging
 
----
-
-##  Screenshots
-
-(Add screenshots of pingall, port down, port up, logs)
 
 ---
 
